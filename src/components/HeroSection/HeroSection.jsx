@@ -2,7 +2,12 @@ import allGirlImg from '../../assets/images/allGirl.webp';
 import allGirlMobileImg from '../../assets/images/allGirl-mobile.webp';
 import './HeroSection.css';
 
-export default function HeroSection({ onShopNow, onBrowseShoes, department = 'clothes' }) {
+export default function HeroSection({
+  onShopNow,
+  onBrowseShoes,
+  department = 'clothes',
+  showShoesButton = false,
+}) {
   return (
     <section className="hero">
       <picture>
@@ -41,7 +46,7 @@ export default function HeroSection({ onShopNow, onBrowseShoes, department = 'cl
           >
             تصفحي المنتجات
           </button>
-          {department === 'clothes' && onBrowseShoes && (
+          {showShoesButton && department === 'clothes' && onBrowseShoes && (
             <button
               className="hero-btn hero-btn--secondary"
               onClick={onBrowseShoes}

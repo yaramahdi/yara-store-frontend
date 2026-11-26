@@ -108,6 +108,7 @@ export default function Home({ department = 'clothes' }) {
         department={department}
         onShopNow={scrollToProducts}
         onBrowseShoes={() => navigate('/shoes')}
+        showShoesButton={false}
       />
       <FeaturesBar />
 
